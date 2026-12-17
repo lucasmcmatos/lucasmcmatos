@@ -38,7 +38,7 @@ Applied Machine Learning research since 2022 (time series, regression, computer 
 LSTM · fine-tuning · time series · regression
 
 **Generative AI and systems**
-RAG · agents and multi-agent systems · LLMs · Agno · PgVector
+RAG · agents and multi-agent systems · LLMs · Agno 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
 **Tools**
